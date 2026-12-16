@@ -1,6 +1,5 @@
 package app.g_agent.proposal_service.service;
 
-import static org.junit.jupiter.api.DynamicTest.stream;
 
 import java.net.URI;
 import java.util.HashMap;
